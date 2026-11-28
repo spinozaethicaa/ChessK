@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+*.log
+.qa/
+tmp/
+output/
+runtime.json
+runs/*
+!runs/best-model.json

@@ -1,0 +1,26 @@
+{
+ "format": "index=((wk*64+bk)*64+piece)*2+stm, squares a8=0..h1=63, strong side white; byte 0=draw or illegal, n>0: strong side mates in n-1 plies",
+ "tables": {
+  "kqk": {
+   "file": "kqk.bin",
+   "sha256": "8fce3dccef24f66338ca66ff92a298d5c1b85659db7ea6440e64c574018ab8de",
+   "white_to_move_wins": 144508,
+   "longest_mate_plies": 19,
+   "seconds": 14.2
+  },
+  "krk": {
+   "file": "krk.bin",
+   "sha256": "379d9aaef72820714c25ff3983549be65532cf18ea7fc1789eb11b3885276bd5",
+   "white_to_move_wins": 175168,
+   "longest_mate_plies": 31,
+   "seconds": 19.6
+  },
+  "kpk": {
+   "file": "kpk.bin",
+   "sha256": "e7334d73f87a812e9ddbb0fc81ae208cdb5cb3834a1b637d9956718e55669943",
+   "white_to_move_wins": 124960,
+   "longest_mate_plies": 55,
+   "seconds": 6.9
+  }
+ }
+}
